@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IEPC · Instituto Equatorial de Contenção Paranormal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Montserrat:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span></span><span></span><span></span></div>
+        <div><strong>IEPC</strong><small>ACESSO RESTRITO</small></div>
+      </div>
+      <div class="clearance"><span class="pulse"></span> NÍVEL DE ACESSO · 03</div>
+      <nav>
+        <button class="nav-item active" data-view="central"><i>⌘</i> Central</button>
+        <button class="nav-item" data-view="missoes"><i>◈</i> Missões <b id="missionCount">03</b></button>
+        <button class="nav-item" data-view="mesas"><i>◇</i> Mesas & sessões</button>
+        <button class="nav-item" data-view="agentes"><i>◎</i> Agentes</button>
+        <button class="nav-item" data-view="arquivo"><i>▤</i> Arquivo</button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="maria-mini"><span class="orb">✦</span><div><strong>M.A.R.I.A</strong><small>ONLINE · V.4.12</small></div></div>
+        <button class="settings" title="Configurações">⚙</button>
+      </div>
+    </aside>
+
+    <main>
+      <header>
+        <button class="mobile-menu" aria-label="Abrir menu">☰</button>
+        <div class="breadcrumb"><span>IEPC /</span> <strong id="pageTitle">CENTRAL OPERACIONAL</strong></div>
+        <div class="top-actions">
+          <button class="icon-button" title="Notificações">♧<em></em></button>
+          <div class="profile" id="profileButton"><div class="avatar avatar-self">A</div><div><strong>André S.</strong><small>AGENTE</small></div><span>⌄</span></div>
+        </div>
+      </header>
+
+      <section id="central" class="view active">
+        <div class="hero-row">
+          <div>
+            <p class="eyebrow">28 NOV 2026 · FORTALEZA, CE</p>
+            <h1>Bom dia, <span>Agente.</span></h1>
+            <p class="lead">Há <b>2 operações</b> demandando atenção nas próximas 48 horas.</p>
+          </div>
+          <button class="primary-button" id="openMission"><span>+</span> NOVA MISSÃO</button>
+        </div>
+
+        <div class="kpi-grid">
+          <article class="kpi-card"><div class="kpi-icon purple">ϟ</div><div><span>MISSÕES ATIVAS</span><strong id="activeKpi">03</strong><small class="up">↑ 1 esta semana</small></div></article>
+          <article class="kpi-card"><div class="kpi-icon red">◉</div><div><span>AGENTES EM CAMPO</span><strong>12</strong><small>Em 4 operações</small></div></article>
+          <article class="kpi-card"><div class="kpi-icon yellow">◫</div><div><span>PRÓXIMA SESSÃO</span><strong class="date-kpi">29 NOV</strong><small>19:30 · Sala 02</small></div></article>
+          <article class="kpi-card critical"><div class="kpi-icon gray">!</div><div><span>ALERTAS PENDENTES</span><strong>02</strong><small class="danger-text">Requer revisão</small></div></article>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="panel mission-panel">
+            <div class="panel-header"><div><p class="section-label">OPERAÇÕES</p><h2>Missões em andamento</h2></div><button class="text-button" data-goto="missoes">VER TODAS →</button></div>
+            <div id="missionList" class="mission-list"></div>
+          </section>
+          <section class="panel maria-card">
+            <div class="maria-bg"></div>
+            <div class="maria-head"><div class="maria-symbol">✦</div><div><p>M.A.R.I.A</p><small>MÓDULO DE ANÁLISE DE RISCO</small></div><span class="online-dot">ONLINE</span></div>
+            <div class="maria-body"><p>“Analisando padrões de atividade paranormal na região metropolitana.”</p><div class="risk-wrap"><div><span>RISCO MÉDIO DETECTADO</span><strong>62<small>/100</small></strong></div><div class="risk-ring"><span>62%</span></div></div><button class="outline-button" id="analyseButton">ANALISAR NOVA MISSÃO <span>→</span></button></div>
+          </section>
+        </div>
+
+        <section class="council-section"><div class="panel-header"><div><p class="section-label">CONSELHO</p><h2>Os Quatro Conselheiros</h2></div><p class="small-note">PROTOCOLO DE SUPERVISÃO ATIVO</p></div><div class="council-grid">
+          <article class="council energy"><div class="council-sigil">ϟ</div><p>CONSELHEIRO DE</p><h3>ENERGIA</h3><span>Identidade indefinida</span><i></i></article>
+          <article class="council knowledge"><div class="council-sigil">◈</div><p>CONSELHEIRO DE</p><h3>CONHECIMENTO</h3><span>Atlas</span><i></i></article>
+          <article class="council blood"><div class="council-sigil">◉</div><p>CONSELHEIRO DE</p><h3>SANGUE</h3><span>Identidade indefinida</span><i></i></article>
+          <article class="council death"><div class="council-sigil">✣</div><p>CONSELHEIRA DE</p><h3>MORTE</h3><span>Zylpha</span><i></i></article>
+        </div></section>
+        <section class="panel dice-panel">
+          <div class="panel-header"><div><p class="section-label">FERRAMENTA DE CAMPO</p><h2>Terminal de dados</h2></div><span class="dice-status">● PRONTO PARA ROLAR</span></div>
+          <div class="dice-content"><div class="dice-display" id="diceDisplay"><span>◇</span><strong>--</strong><small>AGUARDANDO ROLAGEM</small></div><div class="dice-controls"><label>TIPO DE DADO<select id="dieType"><option value="4">d4</option><option value="6">d6</option><option value="8">d8</option><option value="10">d10</option><option value="12">d12</option><option value="20" selected>d20</option><option value="100">d100</option></select></label><label>QUANTIDADE<input id="diceAmount" type="number" min="1" max="20" value="1" /></label><button class="primary-button" id="rollDice"><span>◇</span> ROLAR DADOS</button><p id="diceDetails">Escolha quantos dados deseja rolar.</p></div></div>
+        </section>
+      </section>
+
+      <section id="missoes" class="view">
+        <div class="hero-row compact"><div><p class="eyebrow">PLANEJAMENTO OPERACIONAL</p><h1>Quadro de <span>missões</span></h1></div><button class="primary-button" id="openMission2"><span>+</span> NOVA MISSÃO</button></div>
+        <div class="filter-row"><button class="filter active">Todas</button><button class="filter">Em andamento</button><button class="filter">Agendadas</button><button class="filter">Concluídas</button><div class="search">⌕ <input placeholder="Buscar missão" /></div></div>
+        <div id="missionBoard" class="mission-board"></div>
+      </section>
+
+      <section id="mesas" class="view">
+        <div class="hero-row compact"><div><p class="eyebrow">CRONOGRAMA</p><h1>Mesas & <span>sessões</span></h1><p class="lead">Organize sua próxima incursão no desconhecido.</p></div><button class="primary-button" id="newSession"><span>+</span> AGENDAR SESSÃO</button></div>
+        <div class="session-layout"><section class="panel calendar"><div class="calendar-head"><button>‹</button><h2>NOVEMBRO 2026</h2><button>›</button></div><div class="weekdays"><span>DOM</span><span>SEG</span><span>TER</span><span>QUA</span><span>QUI</span><span>SEX</span><span>SÁB</span></div><div class="days" id="calendarDays"></div></section><section class="panel session-list"><p class="section-label">PRÓXIMA SESSÃO</p><div class="next-session"><div class="session-date"><b>29</b><span>NOV</span></div><div><h3>Ecos do Silêncio</h3><p>19:30 – 23:30 · Sala de Operações 02</p><div class="mini-avatars"><span>J</span><span>M</span><span>L</span><span>+2</span></div></div></div><p class="section-label upcoming-label">PRÓXIMAS</p><div class="simple-session"><b>05 DEZ</b><span>Relíquias de Pedra Fria</span><small>20:00</small></div><div class="simple-session"><b>12 DEZ</b><span>Plantão de Campo</span><small>18:00</small></div></section></div>
+      </section>
+
+      <section id="agentes" class="view">
+        <div class="hero-row compact"><div><p class="eyebrow">EFETIVO IEPC</p><h1>Registro de <span>agentes</span></h1></div><button class="primary-button" id="newAgent"><span>+</span> REGISTRAR AGENTE</button></div>
+        <div class="agent-layout"><section class="panel agent-profile"><div class="profile-top"><label class="large-avatar avatar-self" id="avatarPreview">A<input type="file" id="photoInput" accept="image/*" hidden /></label><button class="edit-photo" id="photoButton">ALTERAR FOTO</button><span class="status">● DISPONÍVEL</span></div><h2>André Siqueira</h2><p class="agent-id">IEPC-0427 · ESPECIALISTA</p><div class="nex-line"><span>NEX</span><div class="progress"><i style="width:45%"></i></div><b>45%</b></div><button class="outline-button full" id="openSheet">ABRIR FICHA COMPLETA →</button></section><section class="panel stats-panel"><div class="panel-header"><div><p class="section-label">STATUS DE CAMPO</p><h2>Ficha operacional</h2></div><small>Alterações salvas localmente</small></div><div id="statControls" class="stat-controls"></div></section></div>
+      </section>
+
+      <section id="arquivo" class="view"><div class="empty-state"><div>▤</div><p class="eyebrow">ARQUIVO IEPC</p><h2>Nenhum documento liberado.</h2><p>Seu nível de acesso atual não permite consultar registros sigilosos.</p></div></section>
+    </main>
+  </div>
+
+  <dialog id="missionModal" class="modal"><form id="missionForm"><div class="modal-head"><div><p class="eyebrow">PROTOCOLO DE OPERAÇÃO</p><h2>Registrar nova missão</h2></div><button class="close-modal" data-close="missionModal" type="button">×</button></div><div class="form-grid"><label class="wide">NOME DA OPERAÇÃO<input required id="mName" placeholder="Ex.: Vigília do Farol" /></label><label>DATA<input required id="mDate" type="date" /></label><label>HORÁRIO<input required id="mTime" type="time" value="19:30" /></label><label>NEX MÍNIMO<select id="mNex"><option value="15">15%</option><option value="25">25%</option><option value="35">35%</option><option value="45">45%</option><option value="50">50%</option><option value="65">65%</option><option value="75">75%</option><option value="85">85%</option><option value="99">99%</option></select></label><label>PRIORIDADE<select id="mPriority"><option value="Conhecimento">Conhecimento</option><option value="Energia">Energia</option><option value="Sangue">Sangue</option><option value="Morte">Morte</option></select></label><div class="wide players-field"><span>SELECIONAR AGENTES</span><div class="player-picks"><label><input type="checkbox" value="André" checked /> André</label><label><input type="checkbox" value="Joana" /> Joana</label><label><input type="checkbox" value="Miguel" /> Miguel</label><label><input type="checkbox" value="Lívia" /> Lívia</label></div></div><label class="wide">DESCRIÇÃO<textarea required id="mDescription" placeholder="Descreva os objetivos, local e riscos conhecidos."></textarea></label></div><div class="modal-actions"><button class="text-button" data-close="missionModal" type="button">CANCELAR</button><button class="primary-button" type="submit">REGISTRAR MISSÃO</button></div></form></dialog>
+
+  <dialog id="riskModal" class="modal risk-modal"><form method="dialog"><div class="modal-head"><div class="maria-symbol">✦</div><div><p class="eyebrow">M.A.R.I.A · SIMULAÇÃO</p><h2>Análise de risco</h2></div><button class="close-modal" value="cancel">×</button></div><div class="risk-result"><div class="risk-ring large"><span id="riskScore">--</span></div><h3 id="riskLabel">Aguardando dados</h3><p id="riskText">O núcleo preditivo está pronto para analisar uma operação.</p></div><button class="primary-button full" id="calculateRisk" type="button">EXECUTAR SIMULAÇÃO</button></form></dialog>
+  <div id="toast" class="toast">Alteração registrada no terminal IEPC.</div>
+  <script src="app.js"></script>
+</body>
+</html>
